@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="tl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="E-Basa - Basahin, Unawain, Umangat! A reading and comprehension app for Filipino learners.">
+    <meta name="keywords" content="Filipino reading app, comprehension quiz, educational app, Tagalog learning">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="E-Basa — Basahin, Unawain, Umangat!">
+    <meta property="og:description" content="Improve reading and comprehension skills for Filipino students">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://yourdomain.com/assets/og-image.png">
+    <meta property="og:url" content="https://yourdomain.com">
+    
+    <title>E-Basa — Basahin, Unawain, Umangat!</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📖</text></svg>">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <style>
+        /* Logo Fix - Add these styles */
+        .logo img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+        }
+        
+        .footer-logo img {
+            width: 40px;
+            height: 40px;
+            object-fit: contain;
+        }
+        
+        /* If logo image fails to load, hide it */
+        .logo img:not([src]), 
+        .logo img[src=""],
+        .footer-logo img:not([src]),
+        .footer-logo img[src=""] {
+            display: none;
+        }
+    </style>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="container">
+            <div class="nav-content">
+                <a href="#" class="logo">
+                    <img src="assets/logo.png" alt="E-Basa Logo" 
+                         onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+                    <span class="logo-icon" style="display: none;">📖</span>
+                    <span class="logo-text">E-Basa</span>
+                </a>
+                
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#features" class="nav-link">Features</a></li>
+                    <li><a href="#screenshots" class="nav-link">Screenshots</a></li>
+                    <li><a href="#how-it-works" class="nav-link">Paano Gumagana</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="https://drive.google.com/uc?export=download&id=1RliZwtElHIzjwvK7Ds9dgvuHvEmKhBXz&confirm=t" class="nav-link download-btn" download>Download APK</a></li>
+                </ul>
+                
+                <button class="hamburger" id="hamburger" aria-label="Toggle menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-bg"></div>
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1 class="hero-title">
+                        <span class="title-icon">📖</span>
+                        E-Basa
+                    </h1>
+                    <p class="hero-tagline">Basahin, Unawain, Umangat!</p>
+                    <p class="hero-description">
+                        Mag-improve sa reading at comprehension skills gamit ang E-Basa! 
+                        Perfect para sa mga estudyanteng gustong maging mas magaling sa pagbasa. 
+                        With fun interactive exercises, makikita mo ang iyong progress at magiging 
+                        confident ka sa klase! Level up your Filipino reading skills ngayon!
+                    </p>
+                    
+                    <div class="hero-buttons">
+                        <a href="https://drive.google.com/uc?export=download&id=1RliZwtElHIzjwvK7Ds9dgvuHvEmKhBXz&confirm=t" class="btn btn-primary" download>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                                <polyline points="7 10 12 15 17 10"></polyline>
+                                <line x1="12" y1="15" x2="12" y2="3"></line>
+                            </svg>
+                            Download APK
+                        </a>
+                        <a href="#features" class="btn btn-outline">
+                            Learn More
+                        </a>
+                    </div>
+                    
+                    <div class="hero-stats">
+                        <div class="stat-item">
+                            <span class="stat-icon">🎤</span>
+                            <div>
+                                <strong>Speech Recognition</strong>
+                                <p>Internet needed for voice</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">🎯</span>
+                            <div>
+                                <strong>3 Levels</strong>
+                                <p>Madali to Mahirap</p>
+                            </div>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-icon">📊</span>
+                            <div>
+                                <strong>Progress Tracking</strong>
+                                <p>See your improvement</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="hero-image">
+                    <div class="phone-mockup">
+                        <div class="phone-frame">
+                            <div class="phone-notch"></div>
+                            <div class="phone-screen">
+                               <img src="assets/menu.jpg" alt="E-Basa App Screenshot">
+                            </div>
+                        </div>
+                        <div class="phone-shadow"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features" id="features">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Features ng E-Basa</h2>
+                <p class="section-subtitle">Everything you need to improve reading comprehension</p>
+            </div>
+            
+            <div class="features-grid">
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon purple">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+                            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Pagsusuri sa Pagbasa</h3>
+                    <p class="feature-description">
+                        Practice reading Filipino words correctly! The app checks if you're reading right. 
+                        Perpekto para sa pag-improve ng pronunciation at reading skills mo.
+                    </p>
+                </div>
+                
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon blue">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3"></path>
+                            <line x1="12" y1="17" x2="12.01" y2="17"></line>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Pagsusulit sa Pag-Unawa</h3>
+                    <p class="feature-description">
+                        Test your understanding with fun quizzes! Answer questions about what you read. 
+                        Magiging mas mataas ang grades mo sa Filipino subject!
+                    </p>
+                </div>
+                
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon pink">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                            <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">3 Levels ng Difficulty</h3>
+                    <p class="feature-description">
+                        Start easy, challenge yourself! Choose from Madali, Katamtaman, or Mahirap. 
+                        Bagay para sa lahat ng grade level - from beginners to advanced readers!
+                    </p>
+                </div>
+                
+                <div class="feature-card" data-animate>
+                    <div class="feature-icon green">
+                        <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="12" y1="20" x2="12" y2="10"></line>
+                            <line x1="18" y1="20" x2="18" y2="4"></line>
+                            <line x1="6" y1="20" x2="6" y2="16"></line>
+                        </svg>
+                    </div>
+                    <h3 class="feature-title">Makita ang Progress Mo!</h3>
+                    <p class="feature-description">
+                        See your scores and accuracy rates! Track how much you've improved. 
+                        Compete with yourself - challenge yourself to beat your high score!
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="screenshots" id="screenshots">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">App Screenshots</h2>
+                <p class="section-subtitle">See E-Basa in action</p>
+            </div>
+            
+            <div class="screenshots-grid">
+                <div class="screenshot-card" data-animate>
+                    <div class="screenshot-mockup">
+                        <img src="assets/level.jpg" alt="Level Selection Screen">
+                    </div>
+                    <h4 class="screenshot-title">Pumili ng Antas</h4>
+                    <p class="screenshot-caption">Choose your difficulty level</p>
+                </div>
+                
+                <div class="screenshot-card" data-animate>
+                    <div class="screenshot-mockup">
+                        <img src="assets/basa.jpg" alt="Reading Exercise Screen">
+                    </div>
+                    <h4 class="screenshot-title">Pagsubok sa Pagbasa</h4>
+                    <p class="screenshot-caption">Read passages</p>
+                </div>
+                                
+                <div class="screenshot-card" data-animate>
+                    <div class="screenshot-mockup">
+                        <img src="assets/unawa.jpg" alt="Comprehension Quiz Screen">
+                    </div>
+                    <h4 class="screenshot-title">Pagsusulit sa Pag-unawa</h4>
+                    <p class="screenshot-caption">Answer comprehension questions</p>
+                </div>
+
+                <div class="screenshot-card" data-animate>
+                    <div class="screenshot-mockup">
+                        <img src="assets/result.jpg" alt="Results Screen">
+                    </div>
+                    <h4 class="screenshot-title">Mga Resulta</h4>
+                    <p class="screenshot-caption">View your performance summary</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Paano Gumagana?</h2>
+                <p class="section-subtitle">Three simple steps to improve your reading</p>
+            </div>
+            
+            <div class="steps-container">
+                <div class="step-card" data-animate>
+                    <div class="step-number">1</div>
+                    <div class="step-icon">🎯</div>
+                    <h3 class="step-title">Pumili ng Antas</h3>
+                    <p class="step-description">
+                        Select your difficulty level: Madali, Katamtaman, o Mahirap
+                    </p>
+                </div>
+                
+                <div class="step-arrow" data-animate>→</div>
+                
+                <div class="step-card" data-animate>
+                    <div class="step-number">2</div>
+                    <div class="step-icon">📖</div>
+                    <h3 class="step-title">Basahin ang Salita</h3>
+                    <p class="step-description">
+                        Read the words or passages carefully and practice pronunciation
+                    </p>
+                </div>
+                
+                <div class="step-arrow" data-animate>→</div>
+                
+                <div class="step-card" data-animate>
+                    <div class="step-number">3</div>
+                    <div class="step-icon">✅</div>
+                    <h3 class="step-title">Sagutin at Tingnan</h3>
+                    <p class="step-description">
+                        Answer comprehension questions and view your results
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-image" data-animate>
+                    <div class="about-illustration">
+                        <div class="illustration-circle purple"></div>
+                        <div class="illustration-circle blue"></div>
+                        <div class="illustration-circle pink"></div>
+                        <div class="illustration-icon">📚</div>
+                    </div>
+                </div>
+                
+                <div class="about-text" data-animate>
+                    <h2 class="section-title">Bakit E-Basa?</h2>
+                    <p class="about-description">
+                        E-Basa ay ginawa para sa mga estudyanteng Pilipino na nais mapabuti ang kanilang 
+                        kakayahan sa pagbasa at pag-unawa. Gamit ang masayang interactive exercises at 
+                        comprehension quizzes, matutulungan ka naming maging mas mahusay na mambabasa!
+                    </p>
+                    
+                    <div class="about-features">
+                        <div class="about-feature">
+                            <span class="about-icon">🎓</span>
+                            <div>
+                                <strong>Para sa Mga Estudyante</strong>
+                                <p>Perfect for elementary to high school students. Improve your reading grades and confidence!</p>
+                            </div>
+                        </div>
+                        
+                        <div class="about-feature">
+                            <span class="about-icon">📱</span>
+                            <div>
+                                <strong>Mag-aral Kahit Saan</strong>
+                                <p>Study at home or in school. Internet required for speech-to-text feature.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="about-feature">
+                            <span class="about-icon">🏆</span>
+                            <div>
+                                <strong>Track Your Progress</strong>
+                                <p>See your improvement with detailed results. Challenge yourself to score higher!</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Download Section -->
+    <section class="download" id="download">
+        <div class="container">
+            <div class="download-content" data-animate>
+                <h2 class="download-title">Handa Ka Na Ba Mag-Level Up?</h2>
+                <p class="download-subtitle">I-download ang E-Basa ngayon at simulan ang iyong reading journey! Maging mas magaling, mas confident, mas mataas ang grades!</p>
+                
+                <a href="https://drive.google.com/uc?export=download&id=1RliZwtElHIzjwvK7Ds9dgvuHvEmKhBXz&confirm=t" class="btn btn-download" download>
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                        <polyline points="7 10 12 15 17 10"></polyline>
+                        <line x1="12" y1="15" x2="12" y2="3"></line>
+                    </svg>
+                    Download APK - It's FREE!
+                </a>
+                
+                <p class="download-note">
+                    ⚡ Latest Version | 📱 Android 5.0+ | 💾 5MB Lang | 🌐 Needs Internet for Voice
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <div class="footer-logo">
+                        <img src="assets/logo.png" alt="E-Basa Logo" 
+                             onerror="this.style.display='none'; this.nextElementSibling.style.display='inline';">
+                        <span class="logo-icon" style="display: none;">📖</span>
+                        <span class="logo-text">E-Basa</span>
+                    </div>
+                    <p class="footer-tagline">Basahin, Unawain, Umangat!</p>
+                    <p class="footer-description">
+                        Made with ❤️ for Filipino Students. Your journey to becoming a better reader starts here! 
+                        Mag-aral, mag-practice, mag-excel! 📖✨
+                    </p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#features">Features</a></li>
+                        <li><a href="#screenshots">Screenshots</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                        <li><a href="#about">About</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Connect</h4>
+                    <ul>
+                        <li>
+                            <a href="#" class="social-link">
+                                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+                                </svg>
+                                Facebook Page
+                            </a>
+                        </li>
+                        <li>
+                            <a href="mailto:contact@ebasa.com">
+                                📧 contact@ebasa.com
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2024 E-Basa. All rights reserved. Made with ❤️ for Filipino learners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="back-to-top" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <polyline points="18 15 12 9 6 15"></polyline>
+        </svg>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="index.js"></script>
+</body>
+</html>
